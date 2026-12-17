@@ -1,0 +1,11 @@
+{
+  "name": "BBE project development",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24-bookworm",
+  "remoteUser": "node",
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["README.md", "src/workspace.mjs"]
+    }
+  },
+  "postCreateCommand": "npm test"
+}
